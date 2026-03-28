@@ -1,6 +1,6 @@
 # neural-net2
 
-Simple feedforward neural network from scratch.
+Neural network from scratch (feedforward + backprop).
 
 Zero dependencies. Python 3.8+.
 
