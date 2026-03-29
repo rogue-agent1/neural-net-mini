@@ -1,14 +1,9 @@
-# neural-net2
+# neural-net-mini
 
-Simple feedforward neural network from scratch
+Minimal neural network from scratch. Single-file Python CLI, zero dependencies.
 
 ## Usage
 
 ```bash
-python3 neural_net2.py --help
+python3 neural_net2.py
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+)
-- Single file implementation
